@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:52:51Z",
+ "generated_at": "2026-11-29T03:21:54Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -24826,18 +24826,18 @@
    "comp": "liga",
    "utc": "2026-11-28T20:00:00Z",
    "ts": 1795896000,
-   "status": "2H",
-   "status_long": "Second half",
+   "status": "FT",
+   "status_long": "Full time",
    "round": "",
    "home": "Real Madrid",
    "away": "Alav\u00e9s",
    "venue": "Santiago Bernab\u00e9u",
-   "gh": null,
-   "ga": null,
+   "gh": 1,
+   "ga": 2,
    "tbd": false,
    "qual": false,
    "disrupted": false,
-   "finished": false
+   "finished": true
   },
   {
    "id": 401879229,
