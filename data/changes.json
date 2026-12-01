@@ -2,6 +2,17 @@
  {
   "detected": "2026-12-01",
   "kind": "moved",
+  "id": 401937465,
+  "comp": "scc",
+  "home": "Motherwell",
+  "away": "Celtic",
+  "from_utc": "2027-01-16T20:00:00Z",
+  "to_utc": "2027-01-16T15:00:00Z",
+  "round": "Fourth Round"
+ },
+ {
+  "detected": "2026-12-01",
+  "kind": "moved",
   "id": 401937566,
   "comp": "cdf",
   "home": "Castanet",
