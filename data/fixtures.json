@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:55:15Z",
+ "generated_at": "2026-12-01T11:17:17Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -53311,6 +53311,14 @@
   "uel": 224,
   "uecl": 366
  },
- "failures": [],
- "warnings": []
+ "failures": [
+  {
+   "comp": "liga",
+   "slug": "esp.1",
+   "error": "esp.1 202612: Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "warnings": [
+  "liga: fetch failed, kept yesterday's 380 fixtures"
+ ]
 }
