@@ -1,5 +1,16 @@
 [
  {
+  "detected": "2026-12-02",
+  "kind": "moved",
+  "id": 401937566,
+  "comp": "cdf",
+  "home": "Castanet",
+  "away": "Marseille",
+  "from_utc": "2026-12-19T20:00:00Z",
+  "to_utc": "2026-12-20T13:45:00Z",
+  "round": "Round Of 64"
+ },
+ {
   "detected": "2026-12-01",
   "kind": "moved",
   "id": 401937465,
