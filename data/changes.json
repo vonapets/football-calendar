@@ -1,5 +1,16 @@
 [
  {
+  "detected": "2026-12-04",
+  "kind": "moved",
+  "id": 401882761,
+  "comp": "liga",
+  "home": "Getafe",
+  "away": "Levante",
+  "from_utc": "2026-12-20T20:00:00Z",
+  "to_utc": "2026-12-20T17:30:00Z",
+  "round": ""
+ },
+ {
   "detected": "2026-12-02",
   "kind": "moved",
   "id": 401937566,
