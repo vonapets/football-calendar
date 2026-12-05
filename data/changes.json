@@ -2,6 +2,17 @@
  {
   "detected": "2026-12-05",
   "kind": "moved",
+  "id": 401937465,
+  "comp": "scc",
+  "home": "Motherwell",
+  "away": "Celtic",
+  "from_utc": "2027-01-16T15:00:00Z",
+  "to_utc": "2027-01-17T16:00:00Z",
+  "round": "Fourth Round"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
   "id": 401882756,
   "comp": "liga",
   "home": "Real Betis",
@@ -96,6 +107,138 @@
   "away": "Atl\u00e9tico Madrid",
   "from_utc": "2027-01-03T20:00:00Z",
   "to_utc": "2027-01-02T13:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938070,
+  "comp": "cdr",
+  "home": "Granada",
+  "away": "Athletic Club",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-17T20:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938083,
+  "comp": "cdr",
+  "home": "Real \u00c1vila",
+  "away": "Real Madrid",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-17T20:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938068,
+  "comp": "cdr",
+  "home": "C\u00e1diz",
+  "away": "Sporting Gij\u00f3n",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-17T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938088,
+  "comp": "cdr",
+  "home": "Castell\u00f3n",
+  "away": "Albacete",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-16T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938085,
+  "comp": "cdr",
+  "home": "Girona",
+  "away": "Alav\u00e9s",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-16T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938082,
+  "comp": "cdr",
+  "home": "Reus FC Reddis",
+  "away": "Real Sociedad",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-16T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938087,
+  "comp": "cdr",
+  "home": "Antequera CF",
+  "away": "Villarreal",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-15T20:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938072,
+  "comp": "cdr",
+  "home": "FC Cartagena",
+  "away": "Sevilla",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-15T20:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938080,
+  "comp": "cdr",
+  "home": "Real Zaragoza",
+  "away": "Barcelona",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-15T20:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938086,
+  "comp": "cdr",
+  "home": "CE Europa",
+  "away": "M\u00e1laga",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-15T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401938071,
+  "comp": "cdr",
+  "home": "Zamora CF",
+  "away": "Real Betis",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-15T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
+  "detected": "2026-12-05",
+  "kind": "moved",
+  "id": 401879210,
+  "comp": "epl",
+  "home": "Manchester United",
+  "away": "Coventry City",
+  "from_utc": "2026-12-05T15:00:00Z",
+  "to_utc": "2026-12-05T16:35:00Z",
   "round": ""
  },
  {
