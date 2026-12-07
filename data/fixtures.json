@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:03:36Z",
+ "generated_at": "2026-12-07T03:51:56Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -27148,18 +27148,18 @@
    "comp": "liga",
    "utc": "2026-12-06T20:00:00Z",
    "ts": 1796587200,
-   "status": "2H",
-   "status_long": "Second half",
+   "status": "FT",
+   "status_long": "Full time",
    "round": "",
    "home": "Atl\u00e9tico Madrid",
    "away": "Real Betis",
    "venue": "Riyadh Air Metropolitano",
-   "gh": null,
-   "ga": null,
+   "gh": 5,
+   "ga": 6,
    "tbd": false,
    "qual": false,
    "disrupted": false,
-   "finished": false
+   "finished": true
   },
   {
    "id": 401933801,
