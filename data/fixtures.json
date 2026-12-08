@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:06:02Z",
+ "generated_at": "2026-12-08T03:44:53Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -29088,24 +29088,6 @@
    "finished": false
   },
   {
-   "id": 401938073,
-   "comp": "cdr",
-   "utc": "2026-12-16T20:00:00Z",
-   "ts": 1797451200,
-   "status": "NS",
-   "status_long": "Not started",
-   "round": "Round Of 32",
-   "home": "FC Andorra",
-   "away": "Tenerife",
-   "venue": "Estadi Nacional d'Andorra",
-   "gh": null,
-   "ga": null,
-   "tbd": true,
-   "qual": false,
-   "disrupted": false,
-   "finished": false
-  },
-  {
    "id": 401938084,
    "comp": "cdr",
    "utc": "2026-12-16T20:00:00Z",
@@ -29242,6 +29224,24 @@
    "home": "C\u00e1diz",
    "away": "Sporting Gij\u00f3n",
    "venue": "Nuevo Mirandilla",
+   "gh": null,
+   "ga": null,
+   "tbd": false,
+   "qual": false,
+   "disrupted": false,
+   "finished": false
+  },
+  {
+   "id": 401938073,
+   "comp": "cdr",
+   "utc": "2026-12-17T18:00:00Z",
+   "ts": 1797530400,
+   "status": "NS",
+   "status_long": "Not started",
+   "round": "Round Of 32",
+   "home": "FC Andorra",
+   "away": "Tenerife",
+   "venue": "Estadi Nacional d'Andorra",
    "gh": null,
    "ga": null,
    "tbd": false,
@@ -46632,6 +46632,17 @@
   }
  ],
  "changes": [
+  {
+   "detected": "2026-12-08",
+   "kind": "moved",
+   "id": 401938073,
+   "comp": "cdr",
+   "home": "FC Andorra",
+   "away": "Tenerife",
+   "from_utc": "2026-12-16T20:00:00Z",
+   "to_utc": "2026-12-17T18:00:00Z",
+   "round": "Round Of 32"
+  },
   {
    "detected": "2026-12-05",
    "kind": "moved",

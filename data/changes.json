@@ -1,5 +1,16 @@
 [
  {
+  "detected": "2026-12-08",
+  "kind": "moved",
+  "id": 401938073,
+  "comp": "cdr",
+  "home": "FC Andorra",
+  "away": "Tenerife",
+  "from_utc": "2026-12-16T20:00:00Z",
+  "to_utc": "2026-12-17T18:00:00Z",
+  "round": "Round Of 32"
+ },
+ {
   "detected": "2026-12-05",
   "kind": "moved",
   "id": 401937465,
