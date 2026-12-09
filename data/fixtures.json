@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:15:24Z",
+ "generated_at": "2026-12-09T15:18:35Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -27400,8 +27400,8 @@
    "comp": "liga",
    "utc": "2026-12-09T19:00:00Z",
    "ts": 1796842800,
-   "status": "NS",
-   "status_long": "Not started",
+   "status": "SUSP",
+   "status_long": "Suspended",
    "round": "",
    "home": "Rayo Vallecano",
    "away": "Athletic Club",
@@ -27410,7 +27410,7 @@
    "ga": null,
    "tbd": false,
    "qual": false,
-   "disrupted": false,
+   "disrupted": true,
    "finished": false
   },
   {
