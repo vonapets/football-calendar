@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:53:31Z",
+ "generated_at": "2026-12-10T17:09:42Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -27544,8 +27544,8 @@
    "comp": "uecl",
    "utc": "2026-12-10T15:30:00Z",
    "ts": 1796916600,
-   "status": "NS",
-   "status_long": "Not started",
+   "status": "2H",
+   "status_long": "Second half",
    "round": "League Phase",
    "home": "Kairat Almaty",
    "away": "Universitatea Craiova",
