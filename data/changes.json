@@ -1,5 +1,49 @@
 [
  {
+  "detected": "2026-12-11",
+  "kind": "moved",
+  "id": 401888194,
+  "comp": "slig",
+  "home": "Galatasaray",
+  "away": "Erzurum BB",
+  "from_utc": "2027-01-31T20:00:00Z",
+  "to_utc": "2027-01-31T16:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-11",
+  "kind": "moved",
+  "id": 401888358,
+  "comp": "slig",
+  "home": "\u00c7orum FK",
+  "away": "Galatasaray",
+  "from_utc": "2027-01-24T20:00:00Z",
+  "to_utc": "2027-01-23T13:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-11",
+  "kind": "moved",
+  "id": 401888213,
+  "comp": "slig",
+  "home": "Gaziantep FK",
+  "away": "Galatasaray",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-15T17:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-11",
+  "kind": "moved",
+  "id": 401939118,
+  "comp": "fac",
+  "home": "Blackburn Rovers",
+  "away": "Newcastle United",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-11T19:30:00Z",
+  "round": "Third Round"
+ },
+ {
   "detected": "2026-12-08",
   "kind": "moved",
   "id": 401938073,
