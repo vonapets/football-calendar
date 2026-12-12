@@ -1,5 +1,82 @@
 [
  {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401938986,
+  "comp": "fac",
+  "home": "Chelsea",
+  "away": "Manchester United",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-10T16:30:00Z",
+  "round": "Third Round"
+ },
+ {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401938982,
+  "comp": "fac",
+  "home": "Mansfield Town",
+  "away": "Tottenham Hotspur",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-10T13:30:00Z",
+  "round": "Third Round"
+ },
+ {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401938983,
+  "comp": "fac",
+  "home": "Coventry City",
+  "away": "Barrow",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-10T12:00:00Z",
+  "round": "Third Round"
+ },
+ {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401938981,
+  "comp": "fac",
+  "home": "Exeter City",
+  "away": "Manchester City",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-09T20:00:00Z",
+  "round": "Third Round"
+ },
+ {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401939112,
+  "comp": "fac",
+  "home": "Nottingham Forest",
+  "away": "Liverpool",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-09T17:15:00Z",
+  "round": "Third Round"
+ },
+ {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401939115,
+  "comp": "fac",
+  "home": "Sunderland",
+  "away": "Middlesbrough",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-09T12:15:00Z",
+  "round": "Third Round"
+ },
+ {
+  "detected": "2026-12-12",
+  "kind": "moved",
+  "id": 401939126,
+  "comp": "fac",
+  "home": "Bradford City",
+  "away": "Arsenal",
+  "from_utc": "2027-01-09T15:00:00Z",
+  "to_utc": "2027-01-08T19:45:00Z",
+  "round": "Third Round"
+ },
+ {
   "detected": "2026-12-11",
   "kind": "moved",
   "id": 401888194,
