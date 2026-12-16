@@ -1,5 +1,104 @@
 [
  {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882738,
+  "comp": "liga",
+  "home": "Sevilla",
+  "away": "Celta Vigo",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-11T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882745,
+  "comp": "liga",
+  "home": "Athletic Club",
+  "away": "Villarreal",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-10T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882741,
+  "comp": "liga",
+  "home": "Espanyol",
+  "away": "Real Betis",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-10T15:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882746,
+  "comp": "liga",
+  "home": "Alav\u00e9s",
+  "away": "Real Sociedad",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-10T13:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882739,
+  "comp": "liga",
+  "home": "Real Madrid",
+  "away": "Levante",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-09T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882737,
+  "comp": "liga",
+  "home": "Valencia",
+  "away": "M\u00e1laga",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-09T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882743,
+  "comp": "liga",
+  "home": "Deportivo",
+  "away": "Rayo Vallecano",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-09T15:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882744,
+  "comp": "liga",
+  "home": "Atl\u00e9tico Madrid",
+  "away": "Racing Santander",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-09T13:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-16",
+  "kind": "moved",
+  "id": 401882742,
+  "comp": "liga",
+  "home": "Elche",
+  "away": "Getafe",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-08T20:00:00Z",
+  "round": ""
+ },
+ {
   "detected": "2026-12-15",
   "kind": "moved",
   "id": 401875012,
