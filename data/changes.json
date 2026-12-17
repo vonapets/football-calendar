@@ -1,5 +1,27 @@
 [
  {
+  "detected": "2026-12-17",
+  "kind": "moved",
+  "id": 401942293,
+  "comp": "dfb",
+  "home": "SV Darmstadt 98",
+  "away": "RB Leipzig",
+  "from_utc": "2027-02-02T20:00:00Z",
+  "to_utc": "2027-02-10T19:45:00Z",
+  "round": "Quarterfinals"
+ },
+ {
+  "detected": "2026-12-17",
+  "kind": "moved",
+  "id": 401942285,
+  "comp": "dfb",
+  "home": "FC Augsburg",
+  "away": "Bayern Munich",
+  "from_utc": "2027-02-02T20:00:00Z",
+  "to_utc": "2027-02-03T19:45:00Z",
+  "round": "Quarterfinals"
+ },
+ {
   "detected": "2026-12-16",
   "kind": "moved",
   "id": 401882738,
