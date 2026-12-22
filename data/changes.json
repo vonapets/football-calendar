@@ -189,6 +189,28 @@
  {
   "detected": "2026-12-22",
   "kind": "moved",
+  "id": 401878697,
+  "comp": "epl",
+  "home": "Manchester United",
+  "away": "Arsenal",
+  "from_utc": "2027-02-27T15:00:00Z",
+  "to_utc": "2027-02-28T16:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879133,
+  "comp": "epl",
+  "home": "Aston Villa",
+  "away": "Chelsea",
+  "from_utc": "2027-02-27T15:00:00Z",
+  "to_utc": "2027-02-28T14:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
   "id": 401875692,
   "comp": "ered",
   "home": "Ajax Amsterdam",
@@ -206,6 +228,72 @@
   "away": "PSV Eindhoven",
   "from_utc": "2027-02-27T20:00:00Z",
   "to_utc": "2027-02-28T11:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879129,
+  "comp": "epl",
+  "home": "Tottenham Hotspur",
+  "away": "Liverpool",
+  "from_utc": "2027-02-27T15:00:00Z",
+  "to_utc": "2027-02-27T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878698,
+  "comp": "epl",
+  "home": "Hull City",
+  "away": "Manchester City",
+  "from_utc": "2027-02-27T15:00:00Z",
+  "to_utc": "2027-02-27T12:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878699,
+  "comp": "epl",
+  "home": "Fulham",
+  "away": "Leeds United",
+  "from_utc": "2027-02-27T15:00:00Z",
+  "to_utc": "2027-02-26T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879137,
+  "comp": "epl",
+  "home": "Brighton & Hove Albion",
+  "away": "Tottenham Hotspur",
+  "from_utc": "2027-02-20T15:00:00Z",
+  "to_utc": "2027-02-22T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879134,
+  "comp": "epl",
+  "home": "Nottingham Forest",
+  "away": "Manchester United",
+  "from_utc": "2027-02-20T15:00:00Z",
+  "to_utc": "2027-02-21T16:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878703,
+  "comp": "epl",
+  "home": "Liverpool",
+  "away": "Hull City",
+  "from_utc": "2027-02-20T15:00:00Z",
+  "to_utc": "2027-02-21T14:00:00Z",
   "round": ""
  },
  {
@@ -233,12 +321,34 @@
  {
   "detected": "2026-12-22",
   "kind": "moved",
+  "id": 401879135,
+  "comp": "epl",
+  "home": "Manchester City",
+  "away": "Newcastle United",
+  "from_utc": "2027-02-20T15:00:00Z",
+  "to_utc": "2027-02-20T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
   "id": 401875695,
   "comp": "ered",
   "home": "PSV Eindhoven",
   "away": "SC Cambuur",
   "from_utc": "2027-02-20T20:00:00Z",
   "to_utc": "2027-02-20T15:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878705,
+  "comp": "epl",
+  "home": "Arsenal",
+  "away": "Fulham",
+  "from_utc": "2027-02-20T15:00:00Z",
+  "to_utc": "2027-02-20T12:30:00Z",
   "round": ""
  },
  {
@@ -277,12 +387,155 @@
  {
   "detected": "2026-12-22",
   "kind": "moved",
+  "id": 401878706,
+  "comp": "epl",
+  "home": "Ipswich Town",
+  "away": "Arsenal",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-11T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879140,
+  "comp": "epl",
+  "home": "Tottenham Hotspur",
+  "away": "Manchester City",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-10T20:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879145,
+  "comp": "epl",
+  "home": "Coventry City",
+  "away": "Liverpool",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-10T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878707,
+  "comp": "epl",
+  "home": "Everton",
+  "away": "Leeds United",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-10T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879144,
+  "comp": "epl",
+  "home": "Fulham",
+  "away": "Nottingham Forest",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-10T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879141,
+  "comp": "epl",
+  "home": "Newcastle United",
+  "away": "Chelsea",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-10T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
   "id": 401875668,
   "comp": "ered",
   "home": "PSV Eindhoven",
   "away": "ADO Den Haag",
   "from_utc": "2027-01-23T20:00:00Z",
   "to_utc": "2027-02-10T19:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879142,
+  "comp": "epl",
+  "home": "Manchester United",
+  "away": "Brighton & Hove Albion",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-09T20:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879146,
+  "comp": "epl",
+  "home": "Aston Villa",
+  "away": "AFC Bournemouth",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-09T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878708,
+  "comp": "epl",
+  "home": "Crystal Palace",
+  "away": "Brentford",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-09T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879143,
+  "comp": "epl",
+  "home": "Hull City",
+  "away": "Sunderland",
+  "from_utc": "2027-02-10T20:00:00Z",
+  "to_utc": "2027-02-09T19:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878712,
+  "comp": "epl",
+  "home": "Arsenal",
+  "away": "Liverpool",
+  "from_utc": "2027-02-06T15:00:00Z",
+  "to_utc": "2027-02-07T16:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879151,
+  "comp": "epl",
+  "home": "Everton",
+  "away": "Newcastle United",
+  "from_utc": "2027-02-06T15:00:00Z",
+  "to_utc": "2027-02-07T14:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879150,
+  "comp": "epl",
+  "home": "Fulham",
+  "away": "Manchester City",
+  "from_utc": "2027-02-06T15:00:00Z",
+  "to_utc": "2027-02-07T14:00:00Z",
   "round": ""
  },
  {
@@ -295,6 +548,72 @@
   "from_utc": "2027-01-23T17:45:00Z",
   "to_utc": "2027-02-07T13:30:00Z",
   "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879148,
+  "comp": "epl",
+  "home": "Manchester United",
+  "away": "Chelsea",
+  "from_utc": "2027-02-06T15:00:00Z",
+  "to_utc": "2027-02-06T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401879149,
+  "comp": "epl",
+  "home": "Ipswich Town",
+  "away": "Tottenham Hotspur",
+  "from_utc": "2027-02-06T15:00:00Z",
+  "to_utc": "2027-02-06T12:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401878710,
+  "comp": "epl",
+  "home": "Leeds United",
+  "away": "AFC Bournemouth",
+  "from_utc": "2027-02-06T15:00:00Z",
+  "to_utc": "2027-02-05T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401945377,
+  "comp": "efl",
+  "home": "Manchester City",
+  "away": "Everton",
+  "from_utc": "2027-02-02T20:00:00Z",
+  "to_utc": "2027-02-04T20:00:00Z",
+  "round": "Semifinals"
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401945376,
+  "comp": "efl",
+  "home": "Crystal Palace",
+  "away": "Liverpool",
+  "from_utc": "2027-02-02T20:00:00Z",
+  "to_utc": "2027-02-03T20:00:00Z",
+  "round": "Semifinals"
+ },
+ {
+  "detected": "2026-12-22",
+  "kind": "moved",
+  "id": 401945378,
+  "comp": "efl",
+  "home": "Liverpool",
+  "away": "Crystal Palace",
+  "from_utc": "2027-01-12T20:00:00Z",
+  "to_utc": "2027-01-13T20:00:00Z",
+  "round": "Semifinals 1st Leg"
  },
  {
   "detected": "2026-12-22",
