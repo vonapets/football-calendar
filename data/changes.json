@@ -1,5 +1,27 @@
 [
  {
+  "detected": "2026-12-28",
+  "kind": "moved",
+  "id": 401885344,
+  "comp": "prim",
+  "home": "Braga",
+  "away": "FC Porto",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-10T20:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-28",
+  "kind": "moved",
+  "id": 401885345,
+  "comp": "prim",
+  "home": "Arouca",
+  "away": "Benfica",
+  "from_utc": "2027-01-10T20:00:00Z",
+  "to_utc": "2027-01-10T18:00:00Z",
+  "round": ""
+ },
+ {
   "detected": "2026-12-22",
   "kind": "moved",
   "id": 401875766,

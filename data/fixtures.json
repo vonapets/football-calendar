@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:10:51Z",
+ "generated_at": "2026-12-28T19:22:30Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -32634,6 +32634,24 @@
    "finished": false
   },
   {
+   "id": 401885345,
+   "comp": "prim",
+   "utc": "2027-01-10T18:00:00Z",
+   "ts": 1799604000,
+   "status": "NS",
+   "status_long": "Not started",
+   "round": "",
+   "home": "Arouca",
+   "away": "Benfica",
+   "venue": "Est\u00e1dio Municipal de Arouca",
+   "gh": null,
+   "ga": null,
+   "tbd": false,
+   "qual": false,
+   "disrupted": false,
+   "finished": false
+  },
+  {
    "id": 401875035,
    "comp": "seri",
    "utc": "2027-01-10T19:45:00Z",
@@ -32670,42 +32688,6 @@
    "finished": false
   },
   {
-   "id": 401885345,
-   "comp": "prim",
-   "utc": "2027-01-10T20:00:00Z",
-   "ts": 1799611200,
-   "status": "NS",
-   "status_long": "Not started",
-   "round": "",
-   "home": "Arouca",
-   "away": "Benfica",
-   "venue": "Est\u00e1dio Municipal de Arouca",
-   "gh": null,
-   "ga": null,
-   "tbd": true,
-   "qual": false,
-   "disrupted": false,
-   "finished": false
-  },
-  {
-   "id": 401885344,
-   "comp": "prim",
-   "utc": "2027-01-10T20:00:00Z",
-   "ts": 1799611200,
-   "status": "NS",
-   "status_long": "Not started",
-   "round": "",
-   "home": "Braga",
-   "away": "FC Porto",
-   "venue": "Est\u00e1dio Municipal de Braga",
-   "gh": null,
-   "ga": null,
-   "tbd": true,
-   "qual": false,
-   "disrupted": false,
-   "finished": false
-  },
-  {
    "id": 401947472,
    "comp": "cdf",
    "utc": "2027-01-10T20:10:00Z",
@@ -32716,6 +32698,24 @@
    "home": "ES Thaon",
    "away": "Marseille",
    "venue": "Stade Robert Sayer",
+   "gh": null,
+   "ga": null,
+   "tbd": false,
+   "qual": false,
+   "disrupted": false,
+   "finished": false
+  },
+  {
+   "id": 401885344,
+   "comp": "prim",
+   "utc": "2027-01-10T20:30:00Z",
+   "ts": 1799613000,
+   "status": "NS",
+   "status_long": "Not started",
+   "round": "",
+   "home": "Braga",
+   "away": "FC Porto",
+   "venue": "Est\u00e1dio Municipal de Braga",
    "gh": null,
    "ga": null,
    "tbd": false,
@@ -46920,6 +46920,28 @@
   }
  ],
  "changes": [
+  {
+   "detected": "2026-12-28",
+   "kind": "moved",
+   "id": 401885344,
+   "comp": "prim",
+   "home": "Braga",
+   "away": "FC Porto",
+   "from_utc": "2027-01-10T20:00:00Z",
+   "to_utc": "2027-01-10T20:30:00Z",
+   "round": ""
+  },
+  {
+   "detected": "2026-12-28",
+   "kind": "moved",
+   "id": 401885345,
+   "comp": "prim",
+   "home": "Arouca",
+   "away": "Benfica",
+   "from_utc": "2027-01-10T20:00:00Z",
+   "to_utc": "2027-01-10T18:00:00Z",
+   "round": ""
+  },
   {
    "detected": "2026-12-22",
    "kind": "moved",
