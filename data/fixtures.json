@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:22:30Z",
+ "generated_at": "2026-12-28T23:57:28Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -30550,18 +30550,18 @@
    "comp": "prim",
    "utc": "2026-12-28T20:45:00Z",
    "ts": 1798490700,
-   "status": "NS",
-   "status_long": "Not started",
+   "status": "FT",
+   "status_long": "Full time",
    "round": "",
    "home": "FC Porto",
    "away": "C.D. Nacional",
    "venue": "Est\u00e1dio do Drag\u00e3o",
-   "gh": null,
-   "ga": null,
+   "gh": 3,
+   "ga": 1,
    "tbd": false,
    "qual": false,
    "disrupted": false,
-   "finished": false
+   "finished": true
   },
   {
    "id": 401879190,
