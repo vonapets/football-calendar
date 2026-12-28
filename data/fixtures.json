@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:03:49Z",
+ "generated_at": "2026-12-28T02:28:17Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -30532,18 +30532,18 @@
    "comp": "epl",
    "utc": "2026-12-27T19:00:00Z",
    "ts": 1798398000,
-   "status": "NS",
-   "status_long": "Not started",
+   "status": "FT",
+   "status_long": "Full time",
    "round": "",
    "home": "Crystal Palace",
    "away": "Arsenal",
    "venue": "Selhurst Park",
-   "gh": null,
-   "ga": null,
+   "gh": 1,
+   "ga": 1,
    "tbd": false,
    "qual": false,
    "disrupted": false,
-   "finished": false
+   "finished": true
   },
   {
    "id": 401885352,
