@@ -1,5 +1,104 @@
 [
  {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882729,
+  "comp": "liga",
+  "home": "Racing Santander",
+  "away": "Osasuna",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-18T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882728,
+  "comp": "liga",
+  "home": "Rayo Vallecano",
+  "away": "Sevilla",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-17T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882733,
+  "comp": "liga",
+  "home": "Barcelona",
+  "away": "Elche",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-17T15:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882732,
+  "comp": "liga",
+  "home": "Getafe",
+  "away": "Athletic Club",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-17T13:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882730,
+  "comp": "liga",
+  "home": "M\u00e1laga",
+  "away": "Real Madrid",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-16T20:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882735,
+  "comp": "liga",
+  "home": "Real Betis",
+  "away": "Deportivo",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-16T17:30:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882736,
+  "comp": "liga",
+  "home": "Atl\u00e9tico Madrid",
+  "away": "Real Sociedad",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-16T15:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882727,
+  "comp": "liga",
+  "home": "Villarreal",
+  "away": "Alav\u00e9s",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-16T13:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-29",
+  "kind": "moved",
+  "id": 401882731,
+  "comp": "liga",
+  "home": "Levante",
+  "away": "Espanyol",
+  "from_utc": "2027-01-17T20:00:00Z",
+  "to_utc": "2027-01-15T20:00:00Z",
+  "round": ""
+ },
+ {
   "detected": "2026-12-28",
   "kind": "moved",
   "id": 401885344,
