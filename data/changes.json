@@ -1,5 +1,38 @@
 [
  {
+  "detected": "2026-12-31",
+  "kind": "moved",
+  "id": 401885326,
+  "comp": "prim",
+  "home": "Benfica",
+  "away": "Casa Pia",
+  "from_utc": "2027-01-24T20:00:00Z",
+  "to_utc": "2027-01-25T20:15:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-31",
+  "kind": "moved",
+  "id": 401885322,
+  "comp": "prim",
+  "home": "Vit\u00f3ria de Guimaraes",
+  "away": "Sporting CP",
+  "from_utc": "2027-01-24T20:00:00Z",
+  "to_utc": "2027-01-24T18:00:00Z",
+  "round": ""
+ },
+ {
+  "detected": "2026-12-31",
+  "kind": "moved",
+  "id": 401885323,
+  "comp": "prim",
+  "home": "FC Porto",
+  "away": "Rio Ave",
+  "from_utc": "2027-01-24T20:00:00Z",
+  "to_utc": "2027-01-23T20:30:00Z",
+  "round": ""
+ },
+ {
   "detected": "2026-12-29",
   "kind": "moved",
   "id": 401882729,
