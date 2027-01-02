@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:28:31Z",
+ "generated_at": "2027-01-02T02:59:36Z",
  "source": "ESPN",
  "season": 2026,
  "season_label": "2026/27",
@@ -30784,18 +30784,18 @@
    "comp": "epl",
    "utc": "2027-01-01T20:00:00Z",
    "ts": 1798833600,
-   "status": "2H",
-   "status_long": "Second half",
+   "status": "FT",
+   "status_long": "Full time",
    "round": "",
    "home": "Leeds United",
    "away": "Everton",
    "venue": "Elland Road",
-   "gh": null,
-   "ga": null,
+   "gh": 3,
+   "ga": 1,
    "tbd": false,
    "qual": false,
    "disrupted": false,
-   "finished": false
+   "finished": true
   },
   {
    "id": 401878728,
